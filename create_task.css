@@ -1,0 +1,108 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 100vh;
+  background: linear-gradient(180deg, #212529, #343a40);
+  padding-top: 70px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  color: #fff;
+}
+.sidebar a {
+  display: block;
+  color: #adb5bd;
+  padding: 12px 20px;
+  text-decoration: none;
+  margin: 4px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.sidebar a:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  margin-left: 230px;
+  background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+  padding: 10px 20px;
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.navbar-user {
+  background: #0d6efd;
+  padding: 6px 18px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.navbar-user:hover {
+  background: #0b5ed7;
+  cursor: default;
+}
+
+/* Content */
+.content {
+  margin-left: 230px;
+  padding: 25px;
+}
+
+/* Form Card */
+.form-card {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Animation */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px) scale(0.95);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.animate-card {
+  animation: fadeSlideUp 0.8s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    padding: 15px;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding-top: 20px;
+  }
+  .navbar {
+    margin-left: 0;
+  }
+}

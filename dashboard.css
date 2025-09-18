@@ -1,0 +1,141 @@
+body {
+  background: #f4f6fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 230px;
+  background: linear-gradient(180deg, #212529, #343a40);
+  padding-top: 70px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+.sidebar a {
+  display: block;
+  color: #adb5bd;
+  padding: 14px 22px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 6px;
+  margin: 4px 12px;
+}
+.sidebar a:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  margin-left: 230px;
+  background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+}
+.user-name {
+  color: #fff;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Content */
+.content {
+  margin-left: 230px;
+  padding: 25px;
+}
+
+/* Column Headers */
+.column-header {
+  border-radius: 12px 12px 0 0;
+  font-weight: 600;
+  padding: 10px 15px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* Column Gradients */
+.todo-header {
+  background: linear-gradient(135deg, #6f42c1, #d63384);
+}
+.progress-header {
+  background: linear-gradient(135deg, #fd7e14, #ffc107);
+  color: #000;
+}
+.done-header {
+  background: linear-gradient(135deg, #20c997, #198754);
+}
+
+/* Task Card */
+.task-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.task-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* Task Fields */
+.task-serial,
+.task-title,
+.task-desc,
+.task-creation,
+.task-finish {
+  font-size: 14px;
+  color: #495057;
+  margin-bottom: 6px;
+  padding: 4px 0;
+  border-bottom: 1px dashed #dee2e6;
+}
+
+
+.dash-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  min-height: 300px; /* height increase */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dash-card:hover {
+  transform: translateY(-3px);
+}
+
+
+/* Responsive */
+@media(max-width: 992px){
+  .content {
+    margin-left: 0;
+    padding: 15px;
+  }
+  .navbar {
+    margin-left: 0;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  .sidebar a {
+    display: inline-block;
+    margin: 4px 6px;
+  }
+}
+

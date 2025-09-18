@@ -1,0 +1,132 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 100vh;
+  background: linear-gradient(180deg, #212529, #343a40);
+  padding-top: 70px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  color: #fff;
+}
+.sidebar a {
+  display: block;
+  color: #adb5bd;
+  padding: 12px 20px;
+  text-decoration: none;
+  margin: 4px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.sidebar a:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  margin-left: 230px;
+  background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+  padding: 10px 20px;
+}
+.navbar-brand {
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.navbar-user {
+  background: #0d6efd;
+  padding: 6px 18px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.navbar-user:hover {
+  background: #0b5ed7;
+  cursor: default;
+}
+
+/* Content */
+.content {
+  margin-left: 230px;
+  padding: 25px;
+}
+
+/* Kanban Columns */
+.kanban-board {
+  padding: 0;
+}
+.kanban-column {
+  border-radius: 10px;
+  padding: 20px;
+  margin-right: 15px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Column Colors */
+.kanban-column.todo {
+  background-color: #b8b2a6;
+}
+.kanban-column.in-progress {
+  background-color: #b8b2a6;
+  color: #212529;
+}
+.kanban-column.done {
+  background-color: #b8b2a6;
+}
+
+/* Buttons Row */
+.buttons-row button {
+  flex: 1;
+  padding: 10px 15px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+.buttons-row button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .content {
+    margin-left: 0;
+    padding: 15px;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding-top: 20px;
+  }
+  .navbar {
+    margin-left: 0;
+  }
+  .kanban-board {
+    flex-direction: column;
+  }
+  .kanban-column {
+    margin-bottom: 15px;
+    margin-right: 0;
+  }
+  .buttons-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
